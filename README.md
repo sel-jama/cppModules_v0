@@ -1,27 +1,19 @@
 # C++ Modules 00–04
 
-> C++98 · 42 curriculum
+Five short stops through the first half of the 42 C++ curriculum. Each exercise builds independently.
 
-A collection of standalone exercises that introduces C++ classes, object lifetime, and object-oriented design.
+1. **[00 · Classes and I/O](cpp_Module00/)** — Start with the megaphone, then inspect how the phone book stores contacts.
+2. **[01 · Object lifetime](cpp_Module01/)** — Follow the zombie exercises through allocation, references, and destruction.
+3. **[02 · Operator overloading](cpp_Module02/)** — Read [Fixed.cpp](cpp_Module02/ex02/Fixed.cpp) to see a fixed-point value expose arithmetic operators.
+4. **[03 · Inheritance](cpp_Module03/)** — Start with the base [ClapTrap class](cpp_Module03/ex00/ClapTrap.hpp).
+5. **[04 · Polymorphism](cpp_Module04/)** — Compare the Animal and WrongAnimal examples in [the first exercise](cpp_Module04/ex00/).
 
-![Virtual dispatch. A base-class interface can call different derived implementations.](docs/project-diagram.svg)
+### Start with the smallest executable
 
-## Module guide
-
-| Module | Topics | Example |
-| --- | --- | --- |
-| [00](cpp_Module00/) | Classes and basic I/O | Megaphone and phone book |
-| [01](cpp_Module01/) | Allocation, references, and object lifetime | Zombie exercises |
-| [02](cpp_Module02/) | Fixed-point numbers and operator overloading | `Fixed` |
-| [03](cpp_Module03/) | Inheritance | `ClapTrap` |
-| [04](cpp_Module04/) | Virtual functions and polymorphism | Animal, Cat, and Dog |
-
-## Run one exercise
-
-Exercises have their own Makefiles. Use Make and a C++ compiler, then start with the megaphone example.
-
-~~~bash
+~~~sh
 cd cpp_Module00/ex00
 make
 ./megaphone "hello, c++"
 ~~~
+
+Use Make and a compiler with C++98 support.
