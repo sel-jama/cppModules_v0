@@ -4,6 +4,8 @@
 
 A collection of standalone exercises that introduces C++ classes, object lifetime, and object-oriented design.
 
+![Virtual dispatch. A base-class interface can call different derived implementations.](docs/project-diagram.svg)
+
 ## Module guide
 
 | Module | Topics | Example |
